@@ -1,0 +1,4 @@
+example/
+.claude/
+*.cmd
+.git
